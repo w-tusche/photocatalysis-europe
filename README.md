@@ -2,7 +2,7 @@
 
 # photocatalysis-europe
 
-Post-processing code for the paper "Impacts of photocatalytic hydrogen production on the European energy system".
+Post-processing code for the paper ["Impacts of photocatalytic hydrogen production on the European energy system"](https://doi.org/10.1039/d6ey00322b).
 
 - Reads the solved PyPSA-Eur networks of the study and writes all data figures and tables of the paper and its Supplementary Material.
 - Solved networks (data package): [Zenodo](https://doi.org/10.5281/zenodo.24293786)
